@@ -1491,6 +1491,7 @@ footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    width: 100%;
 }
 
 .footer__logo {
@@ -1821,6 +1822,7 @@ MOBILE RESPONSIVENESS ↓
     margin-top: 40px;
   }
 }
+}
 
 @media (max-width: 640px) {
   .container {
@@ -1962,7 +1964,7 @@ MOBILE RESPONSIVENESS ↓
     text-align: center;
     line-height: 1.5;
   }
-}
+
 
 
   .nav__logo {
@@ -1973,3 +1975,5 @@ MOBILE RESPONSIVENESS ↓
   main {
     margin-bottom: 80px;
   }
+}
+}
