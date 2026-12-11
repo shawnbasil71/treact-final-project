@@ -244,6 +244,13 @@ HEADER / ABOUT US ↓
     }
 }
 
+.row {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+
 header .row {
   display: flex;
   align-items: center;
@@ -331,7 +338,7 @@ h1 {
   opacity: 0.5;
 }
 
-.header__image--wrapper {
+.header__img--wrapper {
       width: calc(100% - 40%);
       
 }
@@ -339,6 +346,7 @@ h1 {
 .header__img {
   width: 100%;
   height: auto;
+  max-width: 768px;
 }
 
 
@@ -1568,7 +1576,7 @@ MOBILE RESPONSIVENESS ↓
   header .row {
     align-items: flex-end;
   }
-}
+
 
 .steps__grid {
     height: 5rem;
@@ -1608,7 +1616,7 @@ MOBILE RESPONSIVENESS ↓
   .testimonials__description {
     width: calc(100% - 40%);
   }
-
+}
 
 @media (max-width: 1024px) {
   .btn__menu {
@@ -1663,6 +1671,13 @@ MOBILE RESPONSIVENESS ↓
     padding: 32px 8px;
     margin: 0 16px;
   }
+
+  .feature__row {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
   .feature__para {
     max-width: none;
   }
@@ -1768,7 +1783,13 @@ MOBILE RESPONSIVENESS ↓
   .feature {
     width: auto;
     max-width: 384px;
+    padding: 18px 12px;
   }
+
+  .feature__row {
+    padding: 12px;
+  }
+
   .section__para {
     font-size: 14px;
   }
