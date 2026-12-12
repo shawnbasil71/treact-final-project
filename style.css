@@ -2000,7 +2000,7 @@ MOBILE RESPONSIVENESS ↓
 .step__description {
     display: flex;
     flex-direction: column;
-    margin-left: 24px;
+    margin: 64px;
     max-width: 320px;
     align-items: center;
 }
