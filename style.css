@@ -1990,7 +1990,6 @@ MOBILE RESPONSIVENESS ↓
   }
   .feature__para {
     margin-top: 2px;
-    margin-bottom: 8px;
     line-height: 2;
   }
   #steps .section__title {
@@ -2000,7 +1999,7 @@ MOBILE RESPONSIVENESS ↓
 .step__description {
     display: flex;
     flex-direction: column;
-    margin: 64px;
+    margin: 16px;
     max-width: 320px;
     align-items: center;
 }
